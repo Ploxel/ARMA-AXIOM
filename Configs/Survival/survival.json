@@ -1,0 +1,12 @@
+{
+  "survival": {
+    "tickIntervalSeconds": 60,
+    "hungerDecayPerTick": 2.5,
+    "thirstDecayPerTick": 4.0,
+    "hungerWarningThreshold": 25.0,
+    "thirstWarningThreshold": 25.0,
+    "hungerCriticalThreshold": 10.0,
+    "thirstCriticalThreshold": 10.0,
+    "criticalDamagePerTick": 5.0
+  }
+}

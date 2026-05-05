@@ -1,0 +1,49 @@
+{
+  "classes": [
+    {
+      "id": "civilian",
+      "displayName": "Civilian",
+      "description": "An ordinary citizen trying to survive.",
+      "factionRequired": "",
+      "bonusStrength": 0,
+      "bonusEndurance": 0,
+      "bonusCharisma": 2,
+      "bonusIntelligence": 0,
+      "startingItems": ["item_bread", "item_water_bottle"]
+    },
+    {
+      "id": "medic",
+      "displayName": "Medic",
+      "description": "Trained in first aid and emergency care.",
+      "factionRequired": "",
+      "bonusStrength": 0,
+      "bonusEndurance": 1,
+      "bonusCharisma": 0,
+      "bonusIntelligence": 3,
+      "startingItems": ["item_bandage", "item_morphine", "item_water_bottle"]
+    },
+    {
+      "id": "soldier",
+      "displayName": "Soldier",
+      "description": "Combat-trained and mission-focused.",
+      "factionRequired": "military",
+      "bonusStrength": 3,
+      "bonusEndurance": 2,
+      "bonusCharisma": 0,
+      "bonusIntelligence": 0,
+      "startingItems": ["item_ration", "item_water_canteen"]
+    },
+    {
+      "id": "merchant",
+      "displayName": "Merchant",
+      "description": "Trader with a nose for profit.",
+      "factionRequired": "",
+      "bonusStrength": 0,
+      "bonusEndurance": 0,
+      "bonusCharisma": 3,
+      "bonusIntelligence": 2,
+      "startingCurrency": 500,
+      "startingItems": ["item_bread", "item_water_bottle"]
+    }
+  ]
+}

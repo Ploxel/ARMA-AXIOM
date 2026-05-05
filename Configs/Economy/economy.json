@@ -1,0 +1,9 @@
+{
+  "economy": {
+    "currencyName": "Credits",
+    "currencySymbol": "₡",
+    "startingBalance": 250,
+    "maxBalance": 999999,
+    "maxSingleTransaction": 50000
+  }
+}

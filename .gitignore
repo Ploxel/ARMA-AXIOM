@@ -1,0 +1,19 @@
+# Arma Reforger generated files
+*.bak
+*.log
+*.tmp
+Temp/
+Cache/
+
+# Player data (never commit real saves)
+Data/
+Logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.user

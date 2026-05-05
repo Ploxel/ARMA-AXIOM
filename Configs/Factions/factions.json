@@ -1,0 +1,36 @@
+{
+  "factions": [
+    {
+      "id": "civilian",
+      "displayName": "Civilian",
+      "description": "The general population.",
+      "isWhitelisted": false,
+      "ranks": [
+        { "id": "citizen", "displayName": "Citizen", "level": 1, "permissions": [] }
+      ]
+    },
+    {
+      "id": "military",
+      "displayName": "Military",
+      "description": "Armed forces. Whitelisted — admin approval required.",
+      "isWhitelisted": true,
+      "ranks": [
+        { "id": "recruit",  "displayName": "Recruit",  "level": 1, "permissions": ["use_military_equipment"] },
+        { "id": "private",  "displayName": "Private",  "level": 2, "permissions": ["use_military_equipment", "access_armory"] },
+        { "id": "sergeant", "displayName": "Sergeant", "level": 3, "permissions": ["use_military_equipment", "access_armory", "manage_recruits"] },
+        { "id": "officer",  "displayName": "Officer",  "level": 4, "permissions": ["use_military_equipment", "access_armory", "manage_recruits", "issue_orders"] }
+      ]
+    },
+    {
+      "id": "medics",
+      "displayName": "Medical Corps",
+      "description": "Emergency services and field medics.",
+      "isWhitelisted": true,
+      "ranks": [
+        { "id": "trainee",   "displayName": "Trainee",   "level": 1, "permissions": ["use_medkit"] },
+        { "id": "paramedic", "displayName": "Paramedic", "level": 2, "permissions": ["use_medkit", "access_medbay"] },
+        { "id": "doctor",    "displayName": "Doctor",    "level": 3, "permissions": ["use_medkit", "access_medbay", "perform_surgery"] }
+      ]
+    }
+  ]
+}
